@@ -113,21 +113,21 @@ Multi-zone support allows multiple sensors of same type with unique identifiers.
 | BLE to phone/hub | Mesh gateway to WiFi |
 | Direct pairing | Auto-discovery, no pairing needed |
 
-MeshSwarm could replace or complement ESP-NOW in [[moodring]] ring-to-ring communication. Benefits:
+MeshSwarm could replace or complement ESP-NOW in [moodring](../fingertop/moodring/moodring-concept.md) ring-to-ring communication. Benefits:
 - No explicit pairing — rings auto-discover
 - Multi-hop routing — larger range
 - Shared state — all rings see network mood
 
 ### Health Hub
 
-[[health-hub]] could operate as mesh gateway:
+[health-hub](../health-hub/health-hub-concept.md) could operate as mesh gateway:
 - Aggregates sensor data from mesh nodes
 - Bridges mesh to WiFi/cloud
 - Coordinator role for reliability
 
 ### Smart Fabrics
 
-[[smart-fabrics]] sensors could be mesh nodes:
+[smart-fabrics](../../../ideas/concepts/smart-fabrics.md) sensors could be mesh nodes:
 - Each garment zone as a node
 - Distributed sensing with local consensus
 - Gateway in pocket/belt module
@@ -145,7 +145,7 @@ MeshSwarm provides substrate for distributed intelligence:
 | **Swarm coordination** | Emergent behavior from local rules + shared state |
 | **Federated inference** | Split model across nodes, aggregate results |
 
-Aligns with [[exploration-directions]] Edge AI section.
+Aligns with [exploration-directions](../../../ideas/aiot/exploration-directions.md) Edge AI section.
 
 ---
 
@@ -180,10 +180,10 @@ Aligns with [[exploration-directions]] Edge AI section.
 
 ## Related
 
-- [[fingertop-computing]] — Potential mesh node form factor
-- [[health-hub]] — Potential mesh gateway role
-- [[smart-fabrics]] — Distributed sensing mesh application
-- [[exploration-directions]] — Edge AI and swarm intelligence directions
+- [fingertop-computing](../../../ideas/concepts/fingertop-computing.md) — Potential mesh node form factor
+- [health-hub](../health-hub/health-hub-concept.md) — Potential mesh gateway role
+- [smart-fabrics](../../../ideas/concepts/smart-fabrics.md) — Distributed sensing mesh application
+- [exploration-directions](../../../ideas/aiot/exploration-directions.md) — Edge AI and swarm intelligence directions
 
 ---
 

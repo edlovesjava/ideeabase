@@ -77,19 +77,19 @@ Techniques:
 |----------|----------|
 | BLE | Primary uplink to phone/watch |
 | ESP-NOW | Fast peer-to-peer between fingertop devices |
-| [[mesh-swarm]] | Self-organizing mesh with shared state (alternative to ESP-NOW) |
+| [mesh-swarm](../../projects/aiot/infrastructure/mesh-swarm.md) | Self-organizing mesh with shared state (alternative to ESP-NOW) |
 | NFC | Tap interactions, energy harvesting |
 | Capacitive | Touch detection between devices |
 
 ## Related Projects
 
-- [[moodring]] — GSR/temp sensing, LED feedback, ring-to-ring interaction
-- [[pulseox]] — SpO2 and pulse monitoring
-- [[health-hub]] — Upstream aggregator hub for fingertop sensors
+- [moodring](../../projects/aiot/fingertop/moodring/moodring-concept.md) — GSR/temp sensing, LED feedback, ring-to-ring interaction
+- [pulseox](../../projects/aiot/fingertop/pulseox/pulseox-concept.md) — SpO2 and pulse monitoring
+- [health-hub](../../projects/aiot/health-hub/health-hub-concept.md) — Upstream aggregator hub for fingertop sensors
 
 ## Related Concepts
 
-- [[smart-fabrics]] — Complementary soft/textile sensing (distributed body coverage vs fingertip point sensing)
+- [smart-fabrics](./smart-fabrics.md) — Complementary soft/textile sensing (distributed body coverage vs fingertip point sensing)
 
 ## Open Questions
 

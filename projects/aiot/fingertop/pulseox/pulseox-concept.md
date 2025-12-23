@@ -2,9 +2,9 @@
 
 ## Overview
 
-A finger-worn SpO2 and pulse rate monitor in the [[fingertop-computing]] category. Blood oxygen sensing for wellness tracking with wireless connectivity.
+A finger-worn SpO2 and pulse rate monitor in the [fingertop-computing](../../../../ideas/concepts/fingertop-computing.md) category. Blood oxygen sensing for wellness tracking with wireless connectivity.
 
-**Category:** [[fingertop-computing]]
+**Category:** [fingertop-computing](../../../../ideas/concepts/fingertop-computing.md)
 **Status:** Concept
 **Form factors:** Clip (ClipOx) or Ring
 
@@ -316,7 +316,7 @@ Initial path: wellness/informational, avoid medical claims.
 - [ ] E-ink display variant for persistent display without power drain
 - [ ] Ring form factor variant — smaller, no display, continuous wear
 - [ ] Temperature sensor addition (MLX90614 IR thermometer)
-- [ ] Integration with [[moodring]] or keep as separate device?
+- [ ] Integration with [moodring](../moodring/moodring-concept.md) or keep as separate device?
 
 ---
 
@@ -330,9 +330,9 @@ Initial path: wellness/informational, avoid medical claims.
 
 ## Related
 
-- [[fingertop-computing]] — Parent concept
-- [[moodring]] — Sibling project, potential sensor integration
-- [[health-hub]] — Upstream aggregator hub
+- [fingertop-computing](../../../../ideas/concepts/fingertop-computing.md) — Parent concept
+- [moodring](../moodring/moodring-concept.md) — Sibling project, potential sensor integration
+- [health-hub](../../health-hub/health-hub-concept.md) — Upstream aggregator hub
 
 ---
 

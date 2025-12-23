@@ -14,7 +14,7 @@ projects/
 
 ## Conventions
 
-- Use `[[idea-name]]` wiki-style links to cross-reference ideas
+- Use standard markdown links `[name](relative/path.md)` to cross-reference
 - Ideas can link to concepts, and concepts can be shared across domains
 - Projects reference the ideas they build upon
 

@@ -23,7 +23,7 @@ Textiles with embedded sensing, actuation, and communication capabilities. Exten
 └─────────────────────────────────────────────────────────────┘
 ```
 
-Smart fabrics complement [[fingertop-computing]] devices — distributed sensing across the body rather than concentrated at fingertips.
+Smart fabrics complement [fingertop-computing](./fingertop-computing.md) devices — distributed sensing across the body rather than concentrated at fingertips.
 
 ---
 
@@ -181,10 +181,10 @@ Smart fabrics complement [[fingertop-computing]] devices — distributed sensing
 
 ## Related
 
-- [[fingertop-computing]] — Complementary rigid wearable sensing
-- [[health-hub]] — Data aggregation destination
-- [[moodring]] — Potential data fusion (GSR from ring + fabric sensors)
-- [[pulseox]] — Complementary vital signs
+- [fingertop-computing](./fingertop-computing.md) — Complementary rigid wearable sensing
+- [health-hub](../../projects/aiot/health-hub/health-hub-concept.md) — Data aggregation destination
+- [moodring](../../projects/aiot/fingertop/moodring/moodring-concept.md) — Potential data fusion (GSR from ring + fabric sensors)
+- [pulseox](../../projects/aiot/fingertop/pulseox/pulseox-concept.md) — Complementary vital signs
 
 ---
 

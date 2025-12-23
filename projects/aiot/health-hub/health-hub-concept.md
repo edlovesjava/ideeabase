@@ -5,7 +5,7 @@
 
 ## Summary
 
-A portable health monitoring hub that aggregates data from companion wearable sensors, including [[fingertop-computing]] devices. Serves as gateway, display, and emergency alert system while maintaining an approachable, non-clinical aesthetic. Available in three form factors to suit different user preferences and use cases.
+A portable health monitoring hub that aggregates data from companion wearable sensors, including [fingertop-computing](../../../ideas/concepts/fingertop-computing.md) devices. Serves as gateway, display, and emergency alert system while maintaining an approachable, non-clinical aesthetic. Available in three form factors to suit different user preferences and use cases.
 
 ## System Architecture
 
@@ -56,17 +56,17 @@ Compact clip-on device for belt, bag, or lanyard. Balances the watch's full disp
 
 ## Companion Sensors
 
-The hub acts as BLE central, aggregating data from low-power peripherals. Can integrate with custom [[fingertop-computing]] sensors or existing devices using standard GATT profiles.
+The hub acts as BLE central, aggregating data from low-power peripherals. Can integrate with custom [fingertop-computing](../../../ideas/concepts/fingertop-computing.md) sensors or existing devices using standard GATT profiles.
 
 | Sensor | Description | Related Project |
 |--------|-------------|-----------------|
-| Pulse Oximeter | SpO2 and heart rate via MAX30102 | [[pulseox]] |
-| Mood Ring | GSR, temperature, social interaction | [[moodring]] |
+| Pulse Oximeter | SpO2 and heart rate via MAX30102 | [pulseox](../fingertop/pulseox/pulseox-concept.md) |
+| Mood Ring | GSR, temperature, social interaction | [moodring](../fingertop/moodring/moodring-concept.md) |
 | Heart Rate Monitor | Continuous HR from chest strap or wrist band | Standard BLE HR Service |
 | Step Counter | Accelerometer-based activity tracking | — |
 | Blood Pressure | Cuff-based periodic readings | — |
 | Emergency Pendant | Dedicated panic button, deep sleep | — |
-| Smart Garment | Respiration, posture, distributed temp/GSR | [[smart-fabrics]] |
+| Smart Garment | Respiration, posture, distributed temp/GSR | [smart-fabrics](../../../ideas/concepts/smart-fabrics.md) |
 
 ## Core Features
 
@@ -124,11 +124,11 @@ LVGL-based circular UI with watch face metaphor. Apps accessible via rotary enco
 
 ## Related
 
-- [[fingertop-computing]] — Rigid sensor node concept
-- [[smart-fabrics]] — Soft/textile sensor concept
-- [[mesh-swarm]] — Mesh networking infrastructure (alternative to BLE-only)
-- [[pulseox]] — SpO2 sensor project
-- [[moodring]] — GSR/mood sensor project
+- [fingertop-computing](../../../ideas/concepts/fingertop-computing.md) — Rigid sensor node concept
+- [smart-fabrics](../../../ideas/concepts/smart-fabrics.md) — Soft/textile sensor concept
+- [mesh-swarm](../infrastructure/mesh-swarm.md) — Mesh networking infrastructure (alternative to BLE-only)
+- [pulseox](../fingertop/pulseox/pulseox-concept.md) — SpO2 sensor project
+- [moodring](../fingertop/moodring/moodring-concept.md) — GSR/mood sensor project
 
 ---
 

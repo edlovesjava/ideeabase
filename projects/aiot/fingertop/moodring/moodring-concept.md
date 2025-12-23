@@ -12,7 +12,7 @@ A modern take on the mood ring - a finger-worn device that senses biometric sign
 
 ## Category
 
-Part of [[fingertop-computing]] - ultra-miniaturized hand-worn devices that sense passively and communicate to more capable devices.
+Part of [fingertop-computing](../../../../ideas/concepts/fingertop-computing.md) - ultra-miniaturized hand-worn devices that sense passively and communicate to more capable devices.
 
 ---
 
@@ -181,9 +181,9 @@ The cheese factor is a feature for the social/gift markets.
 
 ## Related
 
-- [[fingertop-computing]] — Parent concept
-- [[pulseox]] — Sibling project, potential sensor integration
-- [[health-hub]] — Upstream aggregator hub
+- [fingertop-computing](../../../../ideas/concepts/fingertop-computing.md) — Parent concept
+- [pulseox](../pulseox/pulseox-concept.md) — Sibling project, potential sensor integration
+- [health-hub](../../health-hub/health-hub-concept.md) — Upstream aggregator hub
 
 ---
 
