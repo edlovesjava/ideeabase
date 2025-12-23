@@ -1,1 +1,27 @@
 # ideeabase
+
+A collaborative space for retaining and linking ideas and project plans between humans and AI agents.
+
+## Structure
+
+```
+ideas/
+  aiot/       # AI + IoT focused ideas
+  concepts/   # Cross-domain concepts, shared foundations
+projects/
+  aiot/       # Project plans that may spawn into separate repos
+```
+
+## Conventions
+
+- Use `[[idea-name]]` wiki-style links to cross-reference ideas
+- Ideas can link to concepts, and concepts can be shared across domains
+- Projects reference the ideas they build upon
+
+## Initial Focus
+
+AIoT (Artificial Intelligence + Internet of Things) - but open to expansion into other fields as ideas evolve.
+
+## Germination
+
+Ideas and projects here may germinate into separate repositories with PoC or real implementations. When that happens, link back to the source idea/project.
