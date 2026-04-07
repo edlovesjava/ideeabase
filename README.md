@@ -2,6 +2,22 @@
 
 A collaborative space for retaining and linking ideas and project plans between humans and AI agents.
 
+## Getting Started
+
+This project uses the [horse-sense](https://github.com/edlovesjava/horse-sense) Claude Code plugin for structured SDLC workflows. After cloning, initialize the submodule:
+
+```bash
+git submodule update --init --recursive
+```
+
+Then launch Claude Code with the plugin:
+
+```bash
+claude --plugin-dir ./horse-sense/horse
+```
+
+Run `/horse:guide` to begin the guided SDLC workflow.
+
 ## Structure
 
 ```

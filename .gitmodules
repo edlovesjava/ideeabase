@@ -1,0 +1,3 @@
+[submodule "horse-sense"]
+	path = horse-sense
+	url = https://github.com/edlovesjava/horse-sense.git
